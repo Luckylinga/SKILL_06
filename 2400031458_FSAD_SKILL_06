@@ -1,0 +1,20 @@
+public class Book {
+
+    private String title;
+    private String author;
+
+}
+JAVA
+@RestController
+public class LibraryController {
+
+    @GetMapping("/books")
+    public String getBooks(){
+        return "List of Books";
+    }
+
+    @GetMapping("/book/{title}")
+    public String getBook(@PathVariable String title){
+        return "Searching Book: " + title;
+    }
+}
